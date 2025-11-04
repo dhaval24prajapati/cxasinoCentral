@@ -1,0 +1,1209 @@
+
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no">
+    <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet/css"/>
+    <title>Coinflip</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+	
+	<!-- css section -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/AdminLTE.min.css">
+	<link rel="stylesheet" href="css/all-skins.min.css">
+	<link rel="stylesheet" href="css/dist/main.css">
+	<link rel="stylesheet" href="css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/toastr.min.css">
+	<link rel="stylesheet" href="css/dist/animation.css">
+	<link rel="stylesheet" type="text/css" href="css/jquery.countdownTimer.css">
+	<link rel="stylesheet" type="text/css" href="css/custom.css">
+
+	<!-- css section -->
+</head>
+<body id="body" class="hold-transition skin-blue sidebar-collapse sidebar-mini coinflip">
+<!-- <body id="body" class="hold-transition skin-blue sidebar-collapse sidebar-mini control-sidebar-open"> -->
+	<div class="wrapper">
+		<!-- header nav-bar section -->
+		<nav class="navbar navbar-default navbar-fixed-top navbar-collapse">    
+		    <header>
+		    	<div class="navbar-header">
+		    		<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+			            <span class="sr-only">Toggle navigation</span>
+			            <span class="icon-bar"></span>
+			            <span class="icon-bar"></span>
+			            <span class="icon-bar"></span>
+			          </button>
+			          <a href="index.html" class="logo navbar-brand">
+					    <span class="logo-mini"><img src="img/logo.png" class="w-135"></span>					    
+					</a> 
+		    	</div>
+		    	<div id="navbar" class="navbar-collapse collapse">
+		    		<ul class="nav navbar-nav">
+		    			<li><a href="javascript:void(0);">Streamers</a></li>
+		    			<li class="active"><a href="javascript:void(0);">Mini Games</a></li>
+		    			<li><a href="javascript:void(0);">Store</a></li>
+		    			<li><a href="javascript:void(0);">My Profile</a></li>
+		    		</ul>
+		    		<ul class="nav navbar-nav navbar-right">   
+		              <li>
+		                <input type="text" class="form-control" name="" placeholder="Search...">
+		              </li>
+		              <li>
+		              	<div class="coin_m">
+		              		<button type="button" class="btn btn-coins"><img src="img/coins.png"> 20000</button>
+		              	</div>
+		              </li>
+		              <li>
+		              	<a href="javascript:void(0);" class="user_prfl"><img src="img/user_profile_img.png"></a>
+		              </li>		              
+		            </ul>
+		    	</div>		     
+		    </header>  
+		  </nav>
+		<a href="javascript:void(0);" class="chat_icon" data-controlsidebar="control-sidebar-open"><img src="img/comment.png"></a>
+		<div class="navigation_bar">
+			<div class="row">
+				<div class="col-lg-6 col-xs-6">
+					<a href="javascript:void(0);">
+						<i class="fa fa-angle-left"></i>
+					</a>
+				</div>
+				<div class="col-lg-6 col-xs-6 text-right">
+					<a href="javascript:void(0);" class="search_m">
+						<i class="fa fa-search"></i>
+					</a>
+					<a href="javascript:void(0);" class="chat_icon_m" data-controlsidebar="control-sidebar-open">
+						<img src="img/mob-comment.png">
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="content-wrapper">
+			<div class="main_part">			
+				<div class="center_game_part">
+					<div class="game-link-section">
+			          <ul>
+			            <li>
+			              <a href="index.html">Roulette</a>
+			            </li>
+			            <li class="active">
+			              <a href="coinflip.html">Coinflip</a>
+			            </li>
+			          </ul>
+			        </div>
+			        <section class="container-fluid home-content coinflic_main">
+						<div class="row">
+			            	<!-- game main section -->
+			            	<div class="col-lg-12 col-md-12 full-width">
+			            		<div class="coin_title">Coin Flip</div> 
+			            		<button type="button" id="coin_animation1" class="creat_game_btn btn-green respo_btn">Create game</button>
+			            	</div>
+
+							<div class="col-lg-12 col-md-12 full-width">
+								<div class="inner_content flex_coinfp_box desktop_view">
+								<div class="coin_title openchat">Coin Flip</div> 
+									<div class="coinflip_side_box">
+										<div class="coinflip_chip_bet_box">
+											<div class="row">
+												<div class="col-lg-12">
+													<div class="coin_side">
+														<div class="coinside_label">Side:</div>
+														<div class="coin_chip">
+															<input type="radio" name="emotion" id="gold_coin" class="input-hidden">
+															<label for="gold_coin">
+																<img src="img/red_coin_sm.png">
+															</label>
+														</div>
+														<div class="coin_chip">
+															<input type="radio" name="emotion" id="silver_coin" class="input-hidden">
+															<label for="silver_coin">
+																<img src="img/good_coin_sm.png">
+															</label>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+		            	  			<div class="inner-padding coinflic_btn ovr-hide conflip_right_amount_box">
+							            <div class="roulette">
+							                <div class="xs-p-lr-0">
+							                    <div class="bet_amount">
+							                        <form class="form-inline">
+							                          
+						                              <div class="btn-inline"> 
+						                              <div class="input-group  bet-text-box coniflic_input">
+							                            <div class="input-group">
+							                              <input type="text" class="form-control" id="betAmounts" name="betAmounts" placeholder="20.00">
+							                            </div>
+							                          </div>
+						                              <a class="btn bet-button">Clear</a> 
+						                              <a class="btn bet-button" data-num="1">+0.25</a> 
+						                              <a class="btn bet-button" data-num="5">+1</a>
+						                              <a class="btn bet-button" data-num="10">+10</a>
+						                              <a class="btn bet-button" data-num="20">+100</a> 
+						                              <a class="btn bet-button" data-num="50">+500</a> 
+						                              <a class="btn bet-button">X2</a>
+						                              <a class="btn bet-button">MAX</a>
+						                              <div class="btn bet-button coinflik_dropdown">
+														  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">
+														    x2 <span class="caret"></span>
+														  </button>
+														  <div class="dropdown-menu dropdown-menu-right">
+														    <a class="dropdown-item" href="javascript:void(0);">1 Game</a>
+														    <a class="dropdown-item" href="javascript:void(0);">2 Game </a>
+														    <a class="dropdown-item" href="javascript:void(0);">3 Game</a>
+														    <a class="dropdown-item" href="javascript:void(0);">5 Game</a>
+														    <a class="dropdown-item" href="javascript:void(0);">10 Game</a>
+														  </div>
+														</div>
+						                             
+						                              </div>
+							                        </form>
+							                      </div>
+							                	</div>
+						                    <div class="clearfix"></div>
+						                </div>
+						            </div>
+							        <button type="button" class="creat_game_btn btn-green" id="coin_animation2">Create game</button>
+						        </div>
+								<!-- responsive code -->
+								<div class="inner_content flex_coinfp_box mobile_view">
+									<div class="coinflip_side_box">
+										<div class="coinflip_chip_bet_box">
+											<div class="row">
+												<div class="col-lg-12">
+													<div class="coin_side">
+														<div class="coinside_label">Side:</div>
+														<div class="coin_chip">
+															<input type="radio" name="emotion" id="gold_coin2" class="input-hidden">
+															<label for="gold_coin2">
+																<img src="img/red_coin_sm.png">
+															</label>
+														</div>
+														<div class="coin_chip">
+															<input type="radio" name="emotion" id="silver_coin2" class="input-hidden">
+															<label for="silver_coin2">
+																<img src="img/good_coin_sm.png">
+															</label>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+
+									<div class="btn bet-button coinflik_dropdown">
+									  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">
+									    x2 Games <span class="caret"></span>
+									  </button>
+									  <div class="dropdown-menu">
+									    <a class="dropdown-item" href="javascript:void(0);">1 Game</a>
+									    <a class="dropdown-item" href="javascript:void(0);">2 Game </a>
+									    <a class="dropdown-item" href="javascript:void(0);">3 Game</a>
+									    <a class="dropdown-item" href="javascript:void(0);">5 Game</a>
+									  </div>
+									</div>
+										<div class="inner-padding coinflic_btn ovr-hide conflip_right_amount_box">
+								        	<div class="roulette">
+								            <div class="xs-p-lr-0">
+								                <div class="bet_amount">
+								                    <form class="form-inline">								                      
+								                      <div class="btn-inline"> 
+									                      <div class="input-group bet-text-box coniflic_input">
+									                        <div class="input-group">
+									                          <input type="text" class="form-control" id="betAmounts" name="betAmounts" placeholder="Enter bet amount..">
+									                        </div>
+									                      </div>
+									                      <a class="btn bet-button clear">Clear</a> 
+								                      </div>
+								                    </form>
+								                  </div>
+								                  <div class="bet_amount coinflip_bet">
+								                  	<div class="btn-inline">
+								                  	  <a class="btn bet-button" data-num="1">+0.1</a> 
+								                      <a class="btn bet-button" data-num="5">+1</a>
+								                      <a class="btn bet-button" data-num="10">+5</a>
+								                      <a class="btn bet-button" data-num="20">+10</a> 
+								                      <a class="btn bet-button" data-num="50">+50</a> 
+								                      <a class="btn bet-button">X2</a>
+								                  	</div>
+								                  </div>
+								                   
+								            	</div>
+								            <div class="clearfix"></div>
+								        </div>
+								    	</div>
+								</div>
+								<!-- responsive code end-->
+				            </div>
+							<div class="col-lg-12 col-md-12 full-width my_game_text">
+								<div class="my_game_title">My Games <span>0</span></div>
+								<p>Your Coinflip games will appear here. Start by creating one!</p>
+							</div>
+
+							<div class="col-lg-12 col-md-12 full-width">
+								<div class="inner_content">
+						            <div class="my_game_title mb-3">Open Games <span>8</span></div>
+							        <div class="coinflip_users">
+										<div class="coinflip_game">
+
+											<div class="coinflip_column mb-5">
+											    <div class="coinflip_center">
+											    	<div class="coin_loder">
+											    		<img src="img/red.png">
+											    	</div>
+												</div>
+												<div class="coin_users_bet">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 blur mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/loader_1.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 blur mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/coin_number2.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+											   <div class="coinflip_center"><div class="coin_loder"><img src="img/black.png"></div></div>
+												<div class="coin_users_bet">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 blur mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/loader_1.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 blur mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/coin_number2.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+											    <div class="coinflip_center dis_none"><div class="coin_loder"><img src="img/red.png"></div></div>
+												<div class="coin_users_bet">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/vs_img.png">
+															</div>															
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/coin_number2.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/good_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																		<span class="num_gray">7</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+												<div class="coinflip_center">
+													<!-- <div class="timer_coinflip">
+												    	<div class="timer timer13"></div>
+												    </div> -->
+
+												    <div class="ct-animation cfanim-old"></div>
+												</div>
+												<div class="coin_users_bet">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/good_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="min-height-blok">
+																<!-- <div class="coin_animation" style="display: none;">
+																	<div class="coin">
+																		<div class="heads"></div>
+																		<div class="tails"></div>
+																	</div>
+																</div> -->
+																
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/coin_number2.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																		<span class="num_gray">7</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+												<div class="coin_users_bet light_bg">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/vs_img.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/component.png" class="coin_user_profile">
+																</div>
+																<a href="javascript:void(0);" class="join_btn btn-green">Join Game</a>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+												<div class="coin_users_bet light_bg">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/good_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username123</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/vs_img.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/red.png" class="coin_user_profile">
+																</div>
+																<a href="javascript:void(0);" class="join_btn btn-green">Join Game</a>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+												<div class="coin_users_bet">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/good_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">			
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/vs_img.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/coin_number2.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component_arrow.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="coinflip_column mb-5">
+												<div class="coin_users_bet light_bg">
+													<div class="row">
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-right-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/con_left_icon.png" class="coin_user_profile">
+																	<div class="user_coin_icon">
+																		<img src="img/red_coin_sm.png">
+																	</div>
+																	<div class="user_coin_icon_2">
+																		<img src="img/component-small.png">
+																		<span class="num_top">90</span>
+																	</div>
+																</div>
+																<div class="coinflip_user_name">Username237</div>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 1.000
+																</button>
+															</div>
+														</div>
+														<div class="col-lg-2 col-md-2 col-sm-2 col-2 col-xs-2">
+															<div class="opponent_user">
+																<img src="img/vs_img.png">
+															</div>
+														</div>
+														<div class="col-lg-5 col-md-5 col-sm-5 col-5 col-xs-5 mb-pd-left-7">
+															<div class="user_coin_box">
+																<div class="coinflip_user">
+																	<img src="img/component.png" class="coin_user_profile">
+																</div>
+																<a href="javascript:void(0);" class="join_btn btn-green">Join Game</a>
+																<button type="button" class="coinflip_blue_btn">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span> 0.50
+																</button>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>								
+								</div>
+					        </div>
+					        <!-- chat section -->
+			                <aside class="control-sidebar control-sidebar-dark">
+							    <div class="chat-sliderbar">
+							        <div class="col-md-12 p-l-r-0 chatbar-mobile">
+							            <div class="charbar">
+							            	<a href="javascript:;" class="chatbar-toggle-on" data-controlsidebar="control-sidebar-open">
+							            		<i class="fa fa-close"></i>
+							            	</a>
+							                <div class="title">Chats <a href="javascript:void(0);" class="mobile_chat_close" data-controlsidebar="control-sidebar-open"><i class="fa fa-close"></i></a></div>
+							                <div class="member_list">
+							                    <ul class="list-unstyled chat_message_list" id="chatscroll">
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ClassyBeef</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ChannelTwo</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">AyeZee</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">OnlineCasinoRanger</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">AyeZee</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ChannelTwo</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ClassyBeef</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ChannelTwo</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">AyeZee</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">OnlineCasinoRanger</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">AyeZee</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                        <li class="left clearfix">
+							                        	<div class="chat-img pull-left">
+							                        		<img src="img/anymos.jpg" alt="hermit">
+							                        	</div>
+							                        	<div class="chat-details">
+							                        		<div class="chat-user-name">
+							                        			<span class="cun-left ">ChannelTwo</span>
+							                        			<span class="cun-right">06:34 pm</span>
+							                        		</div>
+							                        		<div class="chat-body clearfix">
+							                        			<div class="header_sec">sds</div>
+							                        		</div>
+							                        	</div>
+							                        </li>
+							                    </ul>
+							                    <div class="message_write">
+							                        <div class="chat_html">
+							                            <div id="chatText" class="form-control chat_input chat_message_div" data-text="Your text here..." contenteditable="true"></div>
+							                            <button class="chat-send chat_msg_send">
+							                                SEND <img src="img/chat-send.png" alt="">
+							                            </button>
+							                            <div class="clearfix"></div>
+							                        </div>
+							                    </div>
+							                  
+							                       
+							                </div>
+							            </div>
+							        </div>
+							    </div>
+							</aside>
+						    <!-- chat section End-->
+					    </div>     
+
+					    <!-- game main section End-->
+			        </section>
+				</div>
+			</div>
+		</div>
+
+		<div class="mobile_footer_links">
+			<ul>
+				<li>
+					<a href="javascript:void(0);">
+						<img src="img/ft_icon_1.png">
+						<span>Streamers</span>
+					</a>
+				</li>
+				<li class="active">
+					<a href="javascript:void(0);">
+						<img src="img/ft_icon_2.png">
+						<span>Mini Games</span>
+					</a>
+				</li>
+				<li>
+					<a href="javascript:void(0);">
+						<img src="img/ft_icon_3.png">
+						<span>Store</span>
+					</a>
+				</li>
+				<li>
+					<a href="javascript:void(0);">
+						<img src="img/ft_icon_4.png">
+						<span>My Profile</span>
+					</a>
+				</li>
+			</ul>
+		</div>
+
+		<footer class="main-footer">
+			<div class="footer_top">
+				<div class="row">
+					<div class="col-lg-7 col-lg-offset-2">
+						<div class="row">
+							<div class="col-lg-4 col-sm-4">
+								<div class="footer_title"><img src="img/community.png"> Community</div>
+								<ul>
+									<li><a href="javascript:void(0);">Forum</a></li>
+									<li><a href="javascript:void(0);">Twitch</a></li>
+									<li><a href="javascript:void(0);">Youtube</a></li>
+								</ul>
+							</div>
+							<div class="col-lg-4 col-sm-4">
+								<div class="footer_title"><img src="img/best_casino.png"> Best Casino Bonuses</div>
+								<ul>
+									<li><a href="javascript:void(0);">Leo Vegas</a></li>
+									<li><a href="javascript:void(0);">Casumo</a></li>
+									<li><a href="javascript:void(0);">Mr.Green</a></li>
+								</ul>
+							</div>
+							<div class="col-lg-4 col-sm-4">
+								<div class="footer_title"><img src="img/information.png"> Information</div>
+								<ul>
+									<li><a href="javascript:void(0);">About us</a></li>
+									<li><a href="javascript:void(0);">Privacy &amp; Cookie Policy</a></li>
+									<li><a href="javascript:void(0);">Terms &amp; Conditions</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		    <div class="row">
+		        <div class="col-sm-12 text-center copyright">
+		            <p>2019 Copyright © <a href="javascript:void(0);">CasinoCentral</a>. All Rights Reserved.</p>
+		        </div>
+		    </div>
+		</footer>
+	</div>
+
+
+	<script type="text/javascript" src="js/jquery-latest.js"></script>
+	<script type="text/javascript" src="js/bootstrap.min.js"></script>
+	<script type="text/javascript" src="js/adminlte.min.js"></script>
+
+	
+	<script type="text/javascript" src="js/donutty-timer.all.min.js"></script>
+	<script type="text/javascript" src="script/prettify.js"></script>
+	<script type="text/javascript" src="script/script.js"></script>
+
+
+	<script type="text/javascript" src="js/jquery.slimscroll.min.js"></script>
+	<script type="text/javascript" src="js/moment.min.js"></script>
+	<script type="text/javascript" src="js/toastr.min.js"></script>
+	<script type="text/javascript" src="script/sidebar-common.js"></script>
+	<script type="text/javascript" src="js/demo.js"></script>
+
+<script>
+	// var money = 1;
+	// 	var timer2;
+	// 	function bet(bet) {
+	// 		if (money) {
+	// 			var randm = Math.random();
+	// 			var ct = ['up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2'];
+	// 			var t = ['up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2'];
+	// 			if (randm <= 0.5) {
+	// 				animate(t[Math.floor(Math.random() * 1)]);
+	// 			} else {
+	// 				animate(ct[Math.floor(Math.random() * 1)]);
+	// 			}
+	// 			setTimeout(function () {
+	// 				if (randm <= 0.5) {
+	// 					if (select == 't') {
+
+	// 					}
+	// 				} else {
+	// 					if (select == 'ct') {
+
+	// 					}
+	// 				}
+	// 			}, 5000);
+	// 		}
+	// 	}
+	// 	document.querySelector('#coin_animation2').onclick = function () {
+	// 		var b = +document.querySelector('#bet');
+	// 		bet(b);
+	// 		timer2.stop();
+
+	// 		setTimeout(function () {
+	// 			timer2.reset();
+	// 		}, 2000);
+	// 	}
+	// 	function animate(ani) {
+	// 		var coin = document.querySelector('.coin');
+	// 		coin.style.animation = '';
+	// 		coin.style.animation = ani + ' 9s ease-in-out';
+	// 		coin.style.animationFillMode = 'forwards';
+	// 	}
+
+
+	// 	var money1 = 1;
+	// 	function bet1(bet) {
+	// 		if (money1) {
+	// 			var randm1 = Math.random();
+	// 			var ct1 = ['up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2'];
+	// 			var t1 = ['up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2'];
+	// 			if (randm1 <= 0.5) {
+	// 				animate1(t1[Math.floor(Math.random() * 1)]);
+	// 			} else {
+	// 				animate(ct1[Math.floor(Math.random() * 1)]);
+	// 			}
+	// 			setTimeout(function () {
+	// 				if (randm1 <= 0.5) {
+	// 					if (select == 't1') {
+
+	// 					}
+	// 				} else {
+	// 					if (select == 'ct1') {
+
+	// 					}
+	// 				}
+	// 			}, 5000);
+	// 		}
+	// 	}
+	// 	document.querySelector('#coin_animation1').onclick = function () {
+	// 		var b1 = +document.querySelector('#bet1');
+	// 		bet1(b1);
+	// 	}
+	// 	function animate1(ani1) {
+	// 		var coin1 = document.querySelector('.coin');
+	// 		coin1.style.animation = '';
+	// 		coin1.style.animation = ani1 + ' 9s ease-in-out';
+	// 		coin1.style.animationFillMode = 'forwards';
+	// 	}
+
+	// 	function animationStart() {
+	// 		$('.coin_animation').show();
+	// 		$('.timer_coinflip').hide();
+	// 		timerStop();
+	// 		var b = +document.querySelector('#bet');
+	// 		// bet(b);
+
+	// 		var randm1 = Math.random();
+	// 		var ct1 = ['up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2', 'up-and-down-ct2'];
+	// 		var t1 = ['up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2', 'up-and-down-t2'];
+	// 		if (randm1 <= 0.5) {
+	// 			animate1(t1[Math.floor(Math.random() * 1)]);
+	// 		} else {
+	// 			animate(ct1[Math.floor(Math.random() * 1)]);
+	// 		}
+	// 		/*setTimeout(function () {
+	// 			timerPlayer();
+	// 		}, 8000);*/
+
+	// 	}
+
+		/* Start : Timer Event */
+		// timer2 = new DonuttyTimer('.timer13', params2);
+
+		//createDounttyTimer();
+		// function timerPlayer() {
+		// 	timer2.play();
+		// }
+		// function timerStop() {
+		// 	timer2.stop();
+		// }
+		/* Event : Timer Event */
+</script>
+
+
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".title").height();
+		var chatmessagebox = $(".message_write").innerHeight();
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + 44);
+			var c_heigt = WindowHeight - totalVal;
+			$('.chat_message_list').slimscroll({
+			  height: $('.chat_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 991) {			
+				var totalVal = parseInt(headerheight + chattitle + chatmessagebox + 44);
+				var c_heigt = WindowHeight - totalVal;
+				$('.chat_message_list').slimscroll({
+				  height: $('.chat_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + 105);
+				var c_heigt = WindowHeight - totalVal;
+				$('.chat_message_list').slimscroll({
+				  height: $('.chat_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + 105);
+				var c_heigt = WindowHeight - totalVal;
+				$('.chat_message_list').slimscroll({
+				  height: $('.chat_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.chat_message_list').slimscroll({
+			  height: $('.chat_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}	
+	}
+</script>
+
+<script>	
+var arr = [
+    [0,0],
+    [0,-200],
+
+    [-200,0],
+    [-400,-400],
+
+    [0,-400],
+    [-200,-400],
+
+    [-400,0],
+    [-400,-200],
+    [-400,-400],
+
+    [0,-600],
+    [-200,-600],
+    [-400,-600],
+
+    [-600,0],
+    [-600,-200],
+    [-600,-400],
+    [-600,-600],
+
+    [0,-800],
+    [-200,-800],
+    [-400,-800],
+    [-600,-800],
+
+    [-800,0],
+    [-800,-200],
+    [-800,-400],
+    [-800,-600],
+    [-800,-800],
+
+    [0,-1000],
+    [-200,-1000],
+    [-400,-1000],
+    [-600,-1000],
+    [-800,-1000],
+
+    [-1000,0],
+    [-1000,-200],
+    [-1000,-400],
+    [-1000,-600],
+    [-1000,-800],
+    [-1000,-1000],
+
+    [0,-1200],
+    [-200,-1200],
+    [-400,-1200],
+    [-600,-1200],
+    [-800,-1200],
+    [-1000,-1200],
+
+    [-1200,0],
+    [-1200,-200],
+    [-1200,-400],
+    [-1200,-600],
+    [-1200,-800],
+    [-1200,-1000],
+    [-1200,-1200],
+
+    [0,-1400],
+    [-200,-1400],
+    [-400,-1400],
+    [-600,-1400],
+    [-800,-1400],
+    [-1000,-1400],
+    [-1200,-1400],
+
+    [-1400,0],
+    [-1400,-200],
+    [-1400,-400],
+    [-1400,-600],
+    [-1400,-800],
+    [-1400,-1000]
+]
+
+var i = 0;
+function changeBgPos(val){
+		console.log(val)
+		console.log(arr[val])
+		
+		$('.cfanim-old').css({
+			'background-position-x': arr[val][0],
+			'background-position-y': arr[val][1]
+		}, 1000, 'linear');
+		i++;
+        
+    if(i == arr.length){
+        clearInterval(timer)
+		i = 0;
+    }
+}
+var timer = null;
+
+$( ".creat_game_btn" ).click(function() {
+	console.log("click");
+    timer = setInterval(function() {
+		changeBgPos(i);	
+    },15)
+});
+
+
+</script>
+
+</body>

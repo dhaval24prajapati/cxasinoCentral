@@ -1,0 +1,360 @@
+.chat_icon {z-index: 9;}
+
+.roulette .bet_amount .bet-text-box.coniflic_input{ display: inline-block; float: left; }
+.coin_title{ font-size: 30px; color: #fff; margin: 30px 0 0px; display: none; font-family: 'ProximaNova-Semibold'; }
+.control-sidebar-open .coin_title{ display: block; }
+.coin_title.openchat { font-family: 'ProximaNova-Bold'; font-size: 30px; color: #fff; width: 19%; display: inline-flex; vertical-align: middle; margin: 0; padding: 10px 0; }
+.control-sidebar-open .coin_title.openchat { display: none; }
+button.creat_game_btn.btn-green { border: none; font-weight: 600; font-size: 13px; padding: 10px 5px; width: 132px !important; display: inline-block; height: 50px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -ms-border-radius: 5px; -o-border-radius: 5px; font-family: 'ProximaNova-Semibold';}
+
+.sidebar-mini .flex_coinfp_box.desktop_view{ padding: 40px 0 10px; }
+.control-sidebar-open .sidebar-mini .flex_coinfp_box.desktop_view{ padding: 40px 0 10px; }
+.coinflic_main {  padding-bottom: 30px; }
+.coinflic_btn .roulette { width: 100%; }
+.content .inner-padding.coinflic_btn{width: 80%; margin-right: 10px;}
+.flex_coinfp_box { display: flex;width: 100%;}
+.coinflip_side_box { width: 14%; display: inline-flex; margin: 0px 10px 0px 0px; }
+.conflip_right_amount_box { width: 75%; display: inline-flex; margin-right: 10px; }
+.coinflip_chip_bet_box { background: #15182c; padding: 0 10px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -ms-border-radius: 5px; -o-border-radius: 5px; width: 100%; margin: 0 auto 20px; }
+.coinside_label { color: #96AEC2; /* font-family: 'ProximaNova-Bold'; */ font-size: 15px; }
+.coin_side { display: table; width: 100%;padding: 10px 10px 10px 0px; }
+.coin_chip { display: table-cell; text-align: center; }
+.coin_chip img { width: 35px; }
+.coin_chip .input-hidden { position: absolute; left: 10px; top: 5px; z-index: -1; }
+.coin_chip input[type=radio] + label>img { transition: 500ms all; border: 2px solid transparent; border-radius: 50%; -webkit-border-radius: 50%; -moz-border-radius: 50%; -ms-border-radius: 50%; -o-border-radius: 50%; }
+.coin_chip input[type=radio]:checked + label>img { border: 2px solid #0fcdd4; box-shadow: 0px 0px 10px 2px #0fcdd4; -webkit-box-shadow: 0px 0px 10px 2px #0fcdd4; -moz-box-shadow: 0px 0px 10px 2px #0fcdd4; -ms-box-shadow: 0px 0px 10px 2px #0fcdd4; -o-box-shadow: 0px 0px 10px 2px #0fcdd4; }
+.coin_chip label { margin-bottom: 0px; }
+
+.light_bg .coinflip_user { margin-top: 12px; margin-bottom: 0; }
+
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown{ padding: 0; background: none; border: none; position: initial; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown button:hover { background: #5E7A91; color: #fff; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown button{ background: none; z-index: 999;border-color:transparent;color: #96AEC2; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown .dropdown-menu { background: #171f2f; width: 110px; position: absolute; right: 11%; left: auto; box-shadow: none; top: auto; margin-top:15px;border-radius: 0 0 5px 5px;-webkit-border-radius: 0 0 5px 5px;-moz-border-radius: 0 0 5px 5px;-o-border-radius: 0 0 5px 5px;-ms-border-radius: 0 0 5px 5px;}
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown .dropdown-menu a.dropdown-item:hover{ color: #fff; background: #5E7A91; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown .dropdown-menu:after{ display: none; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown .dropdown-menu a.dropdown-item { display: inherit; padding: 2px 9px; color:#96AEC2; font-size: 13px; font-weight: normal; line-height: 24px; }
+.my_game_text { margin: 20px 0 40px; }
+.control-sidebar-open .my_game_text { margin: 10px 0 40px; }
+.my_game_title span { color: #66fcf1; }
+.my_game_title { font-size: 20px; font-weight: 600; font-family: 'ProximaNova-Bold'; }
+.my_game_text p { font-size: 14px; color: #5E7A91;  }
+
+.box_img img { width: 160px; }
+
+.opengame_title { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-gap: 2rem; margin-bottom: 2rem; }
+.coin_bg_box.bg_none{ background: #171f2f; border-radius: 9px; }
+span.num_top { position: absolute; bottom: -3px; right: 5px; background: #f6dc92; font-size: 11px; width: 26px; border-radius: 2px; color: #000;font-family: 'ProximaNova-Semibold';}
+span.num_gray { position: absolute; bottom: -3px; right: 5px; background: #becfdc; font-size: 11px; width: 26px; border-radius: 2px; color: #000; }
+
+
+
+
+.coin_animation .coin{top: 0;}
+.coin_users_bet { padding: 15px; border-radius: 15px; -webkit-border-radius: 15px; -moz-border-radius: 15px; -ms-border-radius: 15px; -o-border-radius: 15px;
+    background: #171f2f; }
+.user_coin_box {text-align: center; padding: 10px; background: #0e1524; border-radius: 7px; -webkit-border-radius: 7px; -moz-border-radius: 7px; -ms-border-radius: 7px; -o-border-radius:7px; }
+
+.coinflip_user { margin: 15px auto 5px; position: relative; width: 130px; }
+.coin_user_profile { width: 90px; }
+.user_coin_icon { position: absolute; left: 6px; top: -14px; }
+.user_coin_icon_2{ position: absolute; right: 6px; top: -14px; }
+.user_coin_icon img { width: 40px; }
+.coinflip_user_name { color: #5E7A91; margin: 12px 0; font-size: 12px;font-family: 'ProximaNova-Semibold';}
+.coinflip_blue_btn { border-radius: 5px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -ms-border-radius: 5px; -o-border-radius: 5px; color: #FFEF61; background: #171f2f; width: auto; margin: 0px auto; border: 0px; display: inline-block; width: 100%; padding: 6px; }
+.coinflip_blue_btn:hover, .coinflip_blue_btn:focus { outline: 0px; }
+.coinflip_blue_btn .mtrliccoin { padding: 0px; vertical-align: middle; background: url(../img/chips-yellow.png) 0 0 no-repeat;width: 20px; height: 20px; background-size: 100%; display: inline-table; }
+
+.opponent_user_hide { position: relative; height: 100%; }
+.opponent_user_hide img { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); -webkit-transform: translate(-50%, -50%); -moz-transform: translate(-50%, -50%); -ms-transform: translate(-50%, -50%); -o-transform: translate(-50%, -50%); }
+
+.opponent_user { position: relative; height: 100%; }
+.opponent_user img { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); -webkit-transform: translate(-50%, -50%); -moz-transform: translate(-50%, -50%); -ms-transform: translate(-50%, -50%); -o-transform: translate(-50%, -50%);width: 50px;}
+.btn_join_center .user_coin_icon { left: -10px; }
+
+.coinflip_game{display: flex;flex-wrap:wrap;width: 100%;flex-direction:row;justify-content:space-between;}
+.coinflip_column{flex-shrink: 2;flex-basis: auto;width: 49%; position: relative;}
+.min-height-blok{width: 100%;height: 100%;display: inline-block;}
+
+.heads { transform: rotateY(180deg); background: url('../img/black.png'); background-size: 100% 100%; }
+.tails { background: #7EA2CC; background: url('../img/red.png'); background-size: 100% 100%; }
+.coin_flip_timer{position: absolute;left:50%;top: 50%;transform: translate(-50%,-50%);-webkit-transform: translate(-50%,-50%);-moz-transform: translate(-50%,-50%);-ms-transform: translate(-50%,-50%);-o-transform: translate(-50%,-50%);background: #191c34;width: 50px;height: 50px;padding: 10px;text-align: center;border-radius: 50%;}
+.join_btn {width: 100%; padding: 9px 5px 5px; color: #fff; border-radius: 5px; margin: 7px 0; font-size: 12px; line-height: 1; display: inline-block;font-family: 'ProximaNova-Semibold';}
+.join_btn:hover{ color: #fff; }
+.coin_users_bet.light_bg{ background: #22374d; }
+
+
+.coinflip_center.dis_none{display: none;}
+.blur{filter: blur(8px);-webkit-filter: blur(5px); -ms-filter: blur(5px); -moz-filter: blur(5px);}
+/* .blur{backdrop-filter: blur(6px);
+-webkit-backdrop-filter: blur(6px);}
+ */
+
+.timer_coinflip { height: 200px; display: table-cell; vertical-align: middle; width: 200px; margin: 0 auto; text-align: center; }
+.timer13{width:150px;display:table-cell;text-align:center;margin:0 auto;position: absolute!important;top: 50%;left: 50%;transform: translate(-50%, -50%);-webkit-transform: translate(-50%, -50%);-moz-transform: translate(-50%, -50%);-ms-transform: translate(-50%, -50%);-o-transform: translate(-50%, -50%);}
+.donut-text {color: #fff;font-size: 14px;background: #0E1524;padding: 6px;width: 56px;height: 56px;line-height: 46px;border-radius: 50%;-webkit-border-radius: 50%;-moz-border-radius: 50%;-o-border-radius: 50%;}
+.donut-bg { stroke: transparent; stroke-width: 180; }
+
+
+.coinflip_game .row {display: -ms-flexbox; display: flex; -ms-flex-wrap: wrap; flex-wrap: wrap; margin-right: -15px; margin-left: -15px; }
+.coinflip_center { position: absolute; z-index: 1; left: 0; right: 0; height: 100%; display: table; vertical-align: middle; text-align: center; width: 100%; }
+.coin_loder { height: 200px; display: table-cell; vertical-align: middle; width: 200px; margin: 0 auto; text-align: center; }
+.coin_loder img { width: 150px; display: table-cell; text-align: center; margin: 0 auto; }
+.mb-3, .my-3 { margin-bottom: 1rem!important; }
+.mb-5{ margin-bottom: 20px !important;}
+.roulette .bet_amount .bet-text-box .input-group .form-control{font-family: 'ProximaNova-Semibold';}
+/* animation */
+.ct-animation { background-image: url(../img/black_coin_win.png); background-repeat: no-repeat; z-index: -1; background-position: 0px -1600px; background-size: 1600px 1600px; }
+.t-animation { background-image: url(../img/red_coin_win.png); background-repeat: no-repeat; z-index: -1; background-position: 0px -1600px; background-size: 1600px 1600px; }
+div.ct-animation, div.t-animation { width: 200px; height: 200px; /*top: 0px; position: relative; left: -80px;*/position:absolute;top:50%;left: 50%;transform: translate(-50%,-50%);-webkit-transform: translate(-50%,-50%);-moz-transform: translate(-50%,-50%);-ms-transform: translate(-50%,-50%);-o-transform: translate(-50%,-50%);}
+.coin_anim { z-index: 1; position: relative; }
+/*.t-animation { background-image: url(../img/gold_animation.png); background-repeat: no-repeat; z-index: -1; background-position: 0px -2200px; background-size: 2000px 2200px; }
+.ct-animation { background-image: url(../img/silver_animation.png); background-repeat: no-repeat; z-index: -1; background-position: 0px -2200px; background-size: 2000px 2200px; }*/
+
+.coin_animation{position: absolute;left: 50%;top: 50%;transform: translate(-50%,-50%);-webkit-transform: translate(-50%,-50%);-moz-transform: translate(-50%,-50%);-o-transform: translate(-50%,-50%);-ms-transform: translate(-50%,-50%);z-index: 1;}
+.coin{cursor: default; transform-style: preserve-3d; margin: 0px auto; position: relative; width: 320px; height: 320px; line-height: 50px; transform: scale(0.3, 0.3);box-shadow: 0px 0px 0px #888888; border-radius: 50%; transform-style: preserve-3d;}
+.coin > div { border-radius: 50%; backface-visibility: hidden; width: 100%; height: 100%; backface-visibility: hidden; position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+.heads { transform: rotateY(180deg); background: url('../img/red.png'); background-size: 100% 100%; }
+.tails { background: #7EA2CC; background: url('../img/black.png'); background-size: 100% 100%; }
+.coin_flip_timer{position: absolute;left:50%;top: 50%;transform: translate(-50%,-50%);-webkit-transform: translate(-50%,-50%);-moz-transform: translate(-50%,-50%);-ms-transform: translate(-50%,-50%);-o-transform: translate(-50%,-50%);background: #191c34;width: 50px;height: 50px;padding: 10px;text-align: center;border-radius: 50%;}
+.coundown{font-family: 'Track';color: #f9ba2e;font-size: 22px;line-height: 32px;}
+
+@keyframes up-and-down-ct1 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1440deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(2880deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(2880deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-ct2 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1750deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-ct3 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1560deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-ct4 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(720deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-ct4 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(720deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-ct5 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(2160deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #b4a36d; }
+  100% { transform: rotateY(1080deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #1a6388; }
+}
+@keyframes up-and-down-t1 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1750deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(900deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #1a6388; }
+  100% { transform: rotateY(900deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #b4a36d; }
+}
+@keyframes up-and-down-t2 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1600deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(900deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #1a6388; }
+  100% { transform: rotateY(900deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #b4a36d; }
+}
+@keyframes up-and-down-t3 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1600deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(630deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #1a6388; }
+  100% { transform: rotateY(540deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #b4a36d; }
+}
+@keyframes up-and-down-t4 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1500deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(540deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #1a6388; }
+  100% { transform: rotateY(540deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #b4a36d; }
+}
+@keyframes up-and-down-t5 {
+  0% { transform: rotateY(0deg) scale(0.3, 0.3); }
+  50% { transform: rotateY(1900deg) scale(0.6, 0.6); }
+  90% { transform: rotateY(540deg) scale(0.3, 0.3); box-shadow: 0px 0px 0px #1a6388; }
+  92% { box-shadow: 0px 0px 0px #1a6388; }
+  100% { transform: rotateY(540deg) scale(0.3, 0.3); box-shadow: 0px 0px 50px #b4a36d; }
+}
+/*Coinflip Game Css End*/
+.coinflic_main .roulette .bet_amount .bet-text-box{width: auto;}
+.control-sidebar-open .coinflic_main .roulette .bet_amount .bet-text-box{width: 17%;}
+.coinflic_main .roulette .bet_amount .btn-inline{ width: 100%;padding: 0px 2px;}
+.mobile_view{ display: none; }
+.coinflic_main .respo_btn{ display: none !important; }
+
+
+@media only screen and (max-width: 6000px){
+.coinflip_game { display: flex; flex-wrap: wrap; width: 100%; flex-direction: row; justify-content: start; }
+.coinflip_game { display: flex; flex-wrap: wrap; width: 100%; flex-direction: row; /* justify-content: space-between; */}
+.coinflip_column { width: 20%; padding: 0px 10px; }
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown{position: absolute;}
+}
+@media (max-width: 6000px){
+  .flex_coinfp_box{max-width: 1340px;margin:0px auto;}
+  .roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown{position: absolute;margin-left: 5px;}
+  .roulette .bet_amount .btn-inline{display: inline;}
+  .coin_loder img{width: 190px;}
+  .coinflip_user_name {font-size: 18px;font-family: 'ProximaNova-Semibold';}
+  .opponent_user img{width: 80px;}
+  span.num_top{font-size: 15px;}
+  span.num_gray{font-size: 15px;}
+  .control-sidebar-open .coin_title.openchat{display: inline-flex;}
+  .control-sidebar-open .coin_title{display: none;}
+  .control-sidebar-open .roulette .bet_amount .btn-inline .bet-button{padding: 8px 19px;}
+}
+@media only screen and (max-width: 2800px){
+  .roulette .bet_amount .btn-inline .bet-button{margin:10px 0px;}
+  .opponent_user img{width: 70px;}
+}
+@media only screen and (max-width: 2500px){
+.coinflip_game { display: flex; flex-wrap: wrap; width: 100%; flex-direction: row; justify-content: start; }
+.coinflip_column { width: 33.33%; padding: 0px 10px; }
+}
+@media only screen and (max-width: 1600px){
+.coinflip_game { display: flex; flex-wrap: wrap; width: 100%; flex-direction: row; justify-content: start; }
+.coinflip_column { padding: 0px 10px; width: 33.33%; }
+.coin_loder img{width: 150px;}
+.opponent_user img{width: 40px;}
+.coinflip_user_name {font-size: 12px;}
+span.num_top{font-size: 11px;}
+span.num_gray{font-size: 11px;}
+.control-sidebar-open .coin_title.openchat{display: none;}
+  .control-sidebar-open .coin_title{display: block;}
+  .control-sidebar-open .roulette .bet_amount .btn-inline .bet-button{padding: 8px 15px;}
+}
+
+
+@media (max-width: 1366px){
+	.coinflip_user{ width: auto; }  
+}
+@media (max-width: 1280px){
+  .control-sidebar-open .coinflip_column{width: 50%;}
+  .coin_title.openchat{width: 13%;}
+  .conflip_right_amount_box{width: 80%;}
+  .control-sidebar-open .roulette .bet_amount .btn-inline .bet-button{padding: 8px 10px;}
+}
+
+@media (max-width: 1230px){
+  .desktop_view{display: block;}
+  .coin_title.openchat{display: block;}
+  .coinflip_side_box{display: block;}
+  .conflip_right_amount_box{display: inline-block;}
+  button.creat_game_btn.btn-green{position: relative;top: -40px;}
+  .control-sidebar-open .roulette .bet_amount .btn-inline .bet-button{padding: 8px 13px;}
+}
+
+@media (max-width: 1199px){
+	.coin_user_profile { width: 50px; }
+	.user_coin_icon img, .user_coin_icon_2 img { width: 30px; }
+  span.num_top { right: 4px; font-size: 9px; width: 21px; line-height: 13px; }
+  span.num_gray {  right: 4px; font-size: 9px; width: 21px; line-height: 13px; }
+  .coin{ width: 240px;height: 240px; }
+  .sidebar-mini .flex_coinfp_box.desktop_view{ padding-bottom: 0; }
+}
+@media (max-width: 991px){
+.coinflip_column { width: 50%;}
+.coinflip_side_box{ width: 190px; }
+.roulette .bet_amount .btn-inline .bet-button{ font-size: 12px;margin:10px 0px;}
+.coin_title.openchat{ display: none; }
+.coin_title{ display: block; margin: 30px 0;  }
+.sidebar-mini .flex_coinfp_box.desktop_view{ padding-top: 0;}
+.coinflip_user{ width: 90px; }
+.roulette .bet_amount .btn-inline .bet-button{ padding: 8px 15px;}
+.roulette .bet_amount .btn-inline .btn.bet-button.coinflik_dropdown{position: absolute;}
+
+ button.creat_game_btn.btn-green{top: 0px;display: block;}
+ .coinflic_btn {display: block;width: 100%;}
+}
+
+@media (max-width: 767px){
+  .coinflip .wrapper{background-color: #161E2E;}
+  .coinflip .content-wrapper{background-color: #161E2E;}
+  .coinflip .coin_users_bet{background: #0E1524;}
+  .coinflip .user_coin_box{background: #161E2E;}
+  .coinflip .coinflip_blue_btn{background:#0E1524;}
+  .coinflip_column{width: 50%;}
+
+  .coin_loder{height: 170px;width: 170px;}
+  .coin_loder img { width: 130px;}
+  .coinflip_game .row{flex-wrap: nowrap;-moz-flex-wrap: nowrap; -webkit-flex-wrap: nowrap; -ms-flex-wrap: nowrap; }
+  .join_btn { padding: 6px 5px; border-radius: 3px; margin-bottom: 7px; font-size: 10px; }
+  .mb-pd-left-7{padding-left: 7px;}
+  .mb-pd-right-7{padding-right: 7px;}
+  .coinflip_user{margin:5px auto 5px;}
+  .light_bg .coinflip_user{margin-top: 3px;}
+  .coinflip_blue_btn .mtrliccoin{width: 18px;height: 18px;}
+
+  .desktop_view{ display: none; }
+  .mobile_view{ display: block; margin-top: 15px; }
+  .coinflic_main .respo_btn { display: block !important; float: right; width: 120px !important; }
+  .coin_title{ display: inline-block;  margin: 0;font-size:26px;}
+  .coinflip_side_box{ width: 50%; float: left;margin-right: 0; }
+
+  .mobile_view .btn.bet-button.coinflik_dropdown { position: relative; width: 50%; display: inline-block; height: auto; margin-top: 0px; padding-top: 0;padding-right: 0px; }
+  .mobile_view .coinflik_dropdown button {color: #96AEC2;border-radius: 3px; background: #0e1524; border: 1px solid #1a253b; height: 44px;width: 100%;text-align: left;border-radius: 4px;-webkit-border-radius: 4px;-moz-border-radius: 4px;-ms-border-radius: 4px;-o-border-radius: 4px;}
+  .mobile_view .coin_side{padding: 5px 10px 5px 0px;}
+  .mobile_view .coinflik_dropdown .btn .caret{ margin: 8px 0; float: right; }
+
+  .mobile_view .coinflip_chip_bet_box {border-radius: 4px;-webkit-border-radius: 4px;-moz-border-radius: 4px;-ms-border-radius: 4px;-o-border-radius: 4px; height: 45px; background: #0e1524; border: 1px solid #1a253b;margin:0 auto 10px;}
+  .mobile_view .dropdown-menu:after{ display: none; }
+  .mobile_view  .dropdown-menu{position: absolute; top: 100%; right: 0px; width: 95%; left: auto; background-color: #0e1524; margin-top: -5px; min-width: 110px; box-shadow: 0px 3px 12px rgb(14, 21, 36);-webkit-box-shadow: 0px 3px 12px rgb(14, 21, 36);-ms-box-shadow: 0px 3px 12px rgb(14, 21, 36);-o-box-shadow: 0px 3px 12px rgb(14, 21, 36);-moz-box-shadow: 0px 3px 12px rgb(14, 21, 36); border: 0; border-radius: 5px;-webkit-border-radius: 5px;-moz-border-radius: 5px;-o-border-radius: 5px;-ms-border-radius: 5px; line-height: 34px; }
+  .mobile_view  .dropdown-menu .dropdown-item{text-align: center;}
+  .mobile_view .btn-primary:active, .mobile_view .open>.dropdown-toggle.btn-primary{    background-color: transparent;border-color:none;}
+  .mobile_view .conflip_right_amount_box{ width: 100%; }
+  .coinflic_main .mobile_view .roulette .bet_amount .bet-text-box {  width: 100%;margin:0px;}
+  .mobile_view .roulette .bet_amount .btn-inline{ position: relative; padding: 0; }
+  .mobile_view .roulette .coinflip_bet .btn-inline{display: flex;width: 100%;}
+  .mobile_view .roulette .coinflip_bet .bet-button{width: 100%;margin:5px 3px;}
+
+  .roulette .bet_amount .bet-text-box .input-group .form-control{background-color:#0e1524;background-position:10px 14px;background-size:18px 16px;height: 45px;}
+  .mobile_view .roulette .bet_amount .btn-inline .bet-button.clear{position: absolute; right: 5px; top: 2px;z-index: 9;}
+  .mobile_view .roulette .bet_amount .bet-text-box .input-group .form-control{ padding-right: 80px; }
+  .mobile_view .roulette .bet_amount .bet-text-box .input-group .form-control::-webkit-input-placeholder {color: #5E7A91;font-family: 'ProximaNova-Regular';}
+  .mobile_view .roulette .bet_amount .bet-text-box .input-group .form-control:-ms-input-placeholder {color: #5E7A91;font-family: 'ProximaNova-Regular';}
+  .mobile_view .roulette .bet_amount .bet-text-box .input-group .form-control::placeholder {color: #5E7A91;font-family: 'ProximaNova-Regular';}
+
+  .mobile_view .roulette .bet_amount{margin: 0 auto 4px;}
+  .mobile_view .roulette .bet_amount .btn-inline .bet-button{    padding: 8px 10px;}
+  button.creat_game_btn.btn-green{ height: 36px; }
+}
+@media (max-width: 670px){
+  .coinflip_user{right: 7px;}
+}
+@media (max-width: 575px){
+  .coin_title{font-size: 24px;}
+  .coinflip_column{width: 100%;}
+  .coinflip_user{right: auto;}
+}
+
+@media (max-width: 479px){
+  .coinflip_user{ width: 70px; }
+  .user_coin_icon { position: absolute; left: -5px; top: -5px; }
+  .user_coin_icon_2 { position: absolute; right: -5px; top: -5px; }
+  .coin{ width: 200px; height: 200px; }
+  .coin_title{font-size: 22px;}
+}
+@media (max-width: 375px){
+  .my_game_text p{font-size: 12px;}
+  .my_game_title{margin-bottom: 5px;}
+}
